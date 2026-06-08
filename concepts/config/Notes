@@ -1,0 +1,14 @@
+// install type script 
+run $npm install -g typescript
+
+tsc --version
+to compile the type script file 
+tsc <path to the file> example: tsc one/basictypes.ts
+
+-- in watch mode to update the type script file as nad it changes
+tsc <path to the file> example: tsc one/basictypes.ts -w
+
+
+1. manage project structure // tsc --init
+2. rootDir uncomment
+
